@@ -1,16 +1,23 @@
 package GitHubQuestions;
-
+import java.util.*;
 public class a6_a3Arrays_sum {
     public static void main(String[] args) {
-        int [][]arr={
-             
-            {3,5,4,2},
-            {2,4,5},
-            {4,5,6,7,8},
-            {4,9,2,1},
-            {1,2}
-        };
-        
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter number of arrays: ");
+        int n = sc.nextInt();
+        sc.nextLine(); // consume newline
+
+        int[][] arr = new int[n][];
+        for(int i=0; i<n; i++){
+            System.out.print("Enter number of elements in array " + i + ": ");
+            int m = sc.nextInt();
+            arr[i] = new int[m];
+            System.out.print("Enter " + m + " elements: ");
+            for(int j=0; j<m; j++){
+                arr[i][j] = sc.nextInt();
+            }
+        }
         int sum=0;
         for(int [] a:arr)
         {

@@ -4,6 +4,7 @@ public class TwistedPrime {
     public static void main(String[] args) {
         int n=151;
         System.out.println(twistedPrime(n));
+        System.out.println("jhi");
     }
     public static boolean twistedPrime(int n)
     {
@@ -18,7 +19,7 @@ public class TwistedPrime {
             return n==2;
         }
 
-        for(int i=3;i*i<=n;i++){
+        for(int i=3;i*i<=n;i+=2){
             if(n%i==0)
             {
                 return false;

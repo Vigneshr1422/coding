@@ -11,7 +11,7 @@ public class lookandsay {
             String next = "";
             int c = 1;
 
-            for (int j = 1; j <= s.length(); j++) {
+            for (int j = 1; j <= s.length(); j++) { 
                 if (j < s.length() && s.charAt(j) == s.charAt(j - 1)) {
                     c++;
                 } else {
@@ -25,3 +25,4 @@ public class lookandsay {
         }
     }
 }
+  

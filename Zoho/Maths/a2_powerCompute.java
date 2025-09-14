@@ -11,9 +11,7 @@ public class a2_powerCompute
         int a=15;
         int b=3;
         int c=7;
-
         a=a%c;
-
         int res=1;
         while(b!=0){
             if((b&1)==1){

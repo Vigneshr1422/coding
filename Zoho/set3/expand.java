@@ -19,7 +19,7 @@ public class expand {
             i++;
         }
 
-        int count=integer_parseInt((store.toString()));
+        int count=Integer.parseInt((store.toString()));
         for(int ii=0;ii<count;ii++)
         {
             result.append(ch);
@@ -46,3 +46,57 @@ public class expand {
         return check ? -ans :ans;
     }
 }
+/*
+ * package set3;
+
+public class Expand {
+    public static void main(String[] args) {
+        String str1 = "a[2]b[3]c[2]"; 
+        String str2 = "2[a]3[b]2[c]";
+
+        System.out.println(function(str1)); // aabbbcc
+        System.out.println(function(str2)); // aabbbcc
+    }
+
+    public static String function(String str) {
+        StringBuilder result = new StringBuilder();
+        int i = 0;
+
+        while (i < str.length()) {
+            // Case 1: char first → a[2]
+            if (Character.isLetter(str.charAt(i))) {
+                char ch = str.charAt(i);
+                i++; // move to [
+                i++; // skip '['
+                StringBuilder num = new StringBuilder();
+                while (i < str.length() && Character.isDigit(str.charAt(i))) {
+                    num.append(str.charAt(i));
+                    i++;
+                }
+                i++; // skip ']'
+                int count = Integer.parseInt(num.toString());
+                result.append(String.valueOf(ch).repeat(count));
+            }
+            // Case 2: number first → 2[a]
+            else if (Character.isDigit(str.charAt(i))) {
+                StringBuilder num = new StringBuilder();
+                while (i < str.length() && Character.isDigit(str.charAt(i))) {
+                    num.append(str.charAt(i));
+                    i++;
+                }
+                i++; // skip '['
+                char ch = str.charAt(i);
+                i++; // move past char
+                i++; // skip ']'
+                int count = Integer.parseInt(num.toString());
+                result.append(String.valueOf(ch).repeat(count));
+            }
+            else {
+                i++;
+            }
+        }
+        return result.toString();
+    }
+}
+
+ */

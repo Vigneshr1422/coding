@@ -23,12 +23,12 @@ public class a6_lcmofanyNumber {
 
     }
 
-    public int lcm(int a,int b)
+    public static int lcm(int a,int b)
     {
         return a/(gcd(a, b)) *b;
 
     }
-    public int gcd(int a,int b)
+    public static int gcd(int a,int b)
     {
         while(b!=0)
         {

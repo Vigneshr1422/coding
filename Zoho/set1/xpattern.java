@@ -1,4 +1,9 @@
 public class xpattern {
+    /*
+     * 
+     * Time complexity - > 0(n2)
+     * space complexity -> o(1)
+     */
     public static void main(String[] args) {
         String a="ZohoCorporation";
 
@@ -8,7 +13,7 @@ public class xpattern {
             for(int j=0;j<a.length();j++)
             {
                 if(i==j || (i+j==a.length()-1)){
-                    System.out.print(arr[i]);
+                    System.out.print(a.charAt(j));
                 }else{
                     System.out.print(" ");
                 }

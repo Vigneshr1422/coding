@@ -1,7 +1,28 @@
 package GitHubQuestions;
+/*
+ 🔹 Example (Your code input)
+arr = {4, 0, -1, 3, 5, 3, 6, 8}
+k = 3
 
-import java.util.ArrayDeque;
-import java.util.Arrays;
+🔹 Step-by-step Sliding Window Maximum
+
+Window size = 3
+
+[4,0,-1] → max = 4
+
+[0,-1,3] → max = 3
+
+[-1,3,5] → max = 5
+
+[3,5,3] → max = 5
+
+[5,3,6] → max = 6
+
+[3,6,8] → max = 8
+
+🔹 Output (Answer)
+[4, 3, 5, 5, 6, 8]
+ */
 import java.util.*;
 
 public class Deque_SlidingWindow {

@@ -1,4 +1,7 @@
 public class sudoko {
+    /*
+      o(1) and o(1)
+     */
     public static void main(String[] args) {
         int arr[][]={
                     {5,3,4,6,7,8,9,1,2},
@@ -24,7 +27,6 @@ public class sudoko {
     public static boolean function(int [][]arr)
     {
   if (arr == null || arr.length != 9) return false;
-        for (int[] row : arr) if (row.length != 9) return false;
         for(int i=0;i<9;i++)
         {
             boolean []row=new boolean[9];

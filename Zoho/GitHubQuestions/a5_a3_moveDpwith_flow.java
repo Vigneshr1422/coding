@@ -7,8 +7,8 @@ public class a5_a3_moveDpwith_flow {
             {1,1,1,0,0},
             {1,1,1,1,1},
             {0,0,0,1,0},
-            {1,0,1,1,1},
-            {0,1,1,0,1},
+            {1,0,1,1,0},
+            {0,1,0,1,1},
         };
         int n=arr.length;
        System.out.print(check(arr,n));

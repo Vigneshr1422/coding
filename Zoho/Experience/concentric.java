@@ -1,4 +1,11 @@
 public class concentric {
+    /*
+3 3 3 3 3 
+3 2 2 2 3
+3 2 1 2 3
+3 2 2 2 3
+3 3 3 3 3
+     */
     public static void main(String[] args) {
         int n=3;
 
