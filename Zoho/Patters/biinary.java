@@ -11,8 +11,6 @@ public class biinary {
             System.out.print(val+" ");
         }
         System.out.println();
-
-
     }
  }   
 }

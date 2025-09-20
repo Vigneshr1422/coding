@@ -1,6 +1,11 @@
 package gfg2;
 
 public class GoalParser {
+      public static void main(String[] args) {
+        System.out.println(interpret("G()(al)"));         // Goal
+        System.out.println(interpret("G()()()()(al)"));   // Gooooal
+        System.out.println(interpret("G()()"));           // Goo
+    }+
 
     public static String interpret(String command) {
         StringBuilder sb = new StringBuilder();
@@ -23,10 +28,6 @@ public class GoalParser {
         return sb.toString();
     }
 
-    public static void main(String[] args) {
-        System.out.println(interpret("G()(al)"));         // Goal
-        System.out.println(interpret("G()()()()(al)"));   // Gooooal
-        System.out.println(interpret("G()()"));           // Goo
-    }
+  
 }
 

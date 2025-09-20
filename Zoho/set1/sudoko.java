@@ -31,7 +31,7 @@ public class sudoko {
         {
             boolean []row=new boolean[9];
             boolean []col=new boolean[9];
-            for(int j=0;j<0;j++)
+            for(int j=0;j<9;j++)
             {
                 if(!check(row,arr[i][j])){
                     return false;
